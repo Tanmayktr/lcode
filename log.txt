@@ -298,3 +298,4 @@ Thu Nov 26 14:52:21 UTC 2026: vector<int> v = {10, 20, 30}; v.push_back(40); cou
 Fri Nov 27 14:50:03 UTC 2026: int n = 7; if(n & 1) cout << "Odd number via bitwise check";
 Sat Nov 28 13:58:41 UTC 2026: for(int i=0; i<10; i++) { if(i%2==0) cout << i << " is even" << endl; }
 Sun Nov 29 14:00:40 UTC 2026: int arr[] = {1, 2, 3, 4, 5}; int n = sizeof(arr)/sizeof(arr[0]); cout << "Size: " << n;
+Mon Nov 30 16:42:08 UTC 2026: int n = 7; if(n & 1) cout << "Odd number via bitwise check";
