@@ -300,3 +300,4 @@ Sat Nov 28 13:58:41 UTC 2026: for(int i=0; i<10; i++) { if(i%2==0) cout << i << 
 Sun Nov 29 14:00:40 UTC 2026: int arr[] = {1, 2, 3, 4, 5}; int n = sizeof(arr)/sizeof(arr[0]); cout << "Size: " << n;
 Mon Nov 30 16:42:08 UTC 2026: int n = 7; if(n & 1) cout << "Odd number via bitwise check";
 Tue Dec  1 23:36:30 UTC 2026: int x = 10, y = 20; int maxVal = (x > y) ? x : y; cout << "Max is: " << maxVal;
+Thu Dec  3 04:44:37 UTC 2026: int arr[] = {1, 2, 3, 4, 5}; int n = sizeof(arr)/sizeof(arr[0]); cout << "Size: " << n;
