@@ -324,3 +324,4 @@ Wed Dec 23 12:03:59 UTC 2026: int arr[] = {1, 2, 3, 4, 5}; int n = sizeof(arr)/s
 Thu Dec 24 12:13:22 UTC 2026: int n = 7; if(n & 1) cout << "Odd number via bitwise check";
 Fri Dec 25 11:59:33 UTC 2026: for(int i=0; i<10; i++) { if(i%2==0) cout << i << " is even" << endl; }
 Sat Dec 26 11:30:51 UTC 2026: #include <iostream> using namespace std; int main() { cout << "Hello World"; return 0; }
+Sun Dec 27 11:39:20 UTC 2026: vector<int> v = {10, 20, 30}; v.push_back(40); cout << "Vector size: " << v.size();
